@@ -1,0 +1,5 @@
+# Pas dans le paquet publié : captures du guide (affichées sur pub.dev depuis le dépôt public),
+# fichiers de construction.
+build/
+docs/
+.dart_tool/

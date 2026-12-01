@@ -1,0 +1,40 @@
+name: livras_adresse
+description: "Sélecteur d'adresse de livraison Livras pour les apps Flutter des partenaires : recherche, carte, prix Livras et code de traitement."
+version: 0.1.0
+homepage: https://business.livras.ci
+repository: https://github.com/livras-ci/livras-adresse-flutter
+issue_tracker: https://github.com/livras-ci/livras-adresse-flutter/issues
+documentation: https://business.livras.ci
+topics:
+  - maps
+  - address
+  - delivery
+  - geocoding
+
+environment:
+  sdk: ^3.7.0
+  flutter: ">=3.29.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_map: ^8.2.2
+  flutter_svg: ^2.2.0
+  http: ^1.5.0
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  # La police fait partie de l'identité fixe du sélecteur (licence OFL, fonts/OFL.txt).
+  fonts:
+    - family: Poppins
+      fonts:
+        - asset: fonts/Poppins-Regular.ttf
+        - asset: fonts/Poppins-Medium.ttf
+          weight: 500
+        - asset: fonts/Poppins-SemiBold.ttf
+          weight: 600
